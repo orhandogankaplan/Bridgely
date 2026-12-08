@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bridgely">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="icon" href="/icon-192.png">
+<link rel="stylesheet" href="/app.css">
+<title>Bridgely</title>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-files" viewBox="0 0 24 24"><path d="M7 20V5M3 9l4-4 4 4M17 4v15M13 15l4 4 4-4"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 3h6v3.2H9zM8.8 11h6.4M8.8 15h4"/></symbol>
+    <symbol id="i-pointer" viewBox="0 0 24 24"><path d="M6 3.5l12.5 7-5.6 1.6-2.4 5.9z"/><path d="M13 12.2l4.5 5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6a.6.6 0 0 0 .9.5l10.6-6.8a.6.6 0 0 0 0-1L8.9 4.7a.6.6 0 0 0-.9.5z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.8" height="14" rx="1.2"/><rect x="13.7" y="5" width="3.8" height="14" rx="1.2"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24"><rect x="2.8" y="4" width="18.4" height="12.5" rx="2.2"/><path d="M8.5 20h7M12 16.5V20"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h11M19 17h1"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5L12 4l4.5 4.5M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="8.5" cy="10" r="1.6"/><path d="M21 15.5l-4.8-4.6L7 19"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M13.5 3v5.5H19"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.2"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M20.5 3.5L10 14M20.5 3.5l-6.3 17-4.2-6.5-6.5-4.2z"/></symbol>
+    <symbol id="i-kbd" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.2"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M7.5 14h9"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+    <symbol id="i-power" viewBox="0 0 24 24"><path d="M12 3.5v8M6.6 6.6a7.6 7.6 0 1 0 10.8 0"/></symbol>
+    <symbol id="i-restart" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3M19.5 4.5v4h-4"/></symbol>
+    <symbol id="i-screenoff" viewBox="0 0 24 24"><rect x="2.8" y="4" width="18.4" height="12.5" rx="2.2"/><path d="M8.5 20h7M12 16.5V20M7 8l10 5"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-2.8h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l1.8 2H4.2zM10 21h4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M6 5.5v13M18.5 5.8v12.4a.5.5 0 0 1-.8.4L9.3 12.4a.5.5 0 0 1 0-.8l8.4-6.2a.5.5 0 0 1 .8.4z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M18 5.5v13M5.5 5.8v12.4a.5.5 0 0 0 .8.4l8.4-6.2a.5.5 0 0 0 0-.8L6.3 5.4a.5.5 0 0 0-.8.4z"/></symbol>
+    <symbol id="i-volup" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6M18.5 6.3a8 8 0 0 1 0 11.4"/></symbol>
+    <symbol id="i-voldown" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM16 9.5l5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4.5 7h15M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-paste" viewBox="0 0 24 24"><rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 3h6v3.2H9zM12 10v7M9 14l3 3 3-3"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="M5 6.5V5h14v1.5M12 5v14M9.5 19h5"/></symbol>
+    <symbol id="i-unlink" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1M4 4l16 16"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20.5 20.5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M7.5 12h9"/></symbol>
+    <symbol id="i-backup" viewBox="0 0 24 24"><path d="M7 18.5a4.5 4.5 0 0 1-.6-9 6 6 0 0 1 11.6 1.5 3.8 3.8 0 0 1-.5 7.5"/><path d="M12 20v-8M9 15l3-3 3 3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6L6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M4 6.5h.01M4 12h.01M4 17.5h.01"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11a2.1 2.1 0 0 0-3-3L5 16z"/><path d="M14 7l3 3"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M14.5 4.5l5 5L9 20H4v-5z"/><path d="M12.5 6.5l5 5"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v11l-5 5H5z"/><path d="M14 20v-5h5M8.5 9h7M8.5 12.5h4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-4v-6h-5v6h-4A1.5 1.5 0 0 1 4 19z"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12M11 11V4.5a1.5 1.5 0 0 1 3 0V12M14 11.5V6a1.5 1.5 0 0 1 3 0v8a6.5 6.5 0 0 1-6.5 6.5h-.6a6 6 0 0 1-4.6-2.2L3 14.6a1.6 1.6 0 0 1 2.4-2l2.6 2.4"/></symbol>
+  </defs>
+</svg>
+
+<!-- The status pill at the top. It grows to show what is happening. -->
+<div id="island" class="island" aria-live="polite">
+  <div class="island-row">
+    <span class="island-dot"></span>
+    <span class="island-icon"><svg><use href="#i-check"/></svg></span>
+    <span class="island-text" id="islandText">Bridgely</span>
+  </div>
+  <div class="island-bar"><i id="islandBar"></i></div>
+</div>
+
+<!-- Pairing / first run -->
+<section id="pair" class="pair" hidden>
+  <div class="pair-art" aria-hidden="true">
+    <svg viewBox="0 0 320 170" class="pair-svg">
+      <rect class="pa-phone" x="34" y="30" width="62" height="112" rx="14"/>
+      <rect class="pa-phone-screen" x="41" y="44" width="48" height="84" rx="6"/>
+      <rect class="pa-pc" x="176" y="38" width="118" height="78" rx="9"/>
+      <rect class="pa-pc-screen" x="184" y="46" width="102" height="62" rx="4"/>
+      <path class="pa-stand" d="M220 116v16M206 134h46"/>
+      <path class="pa-link" d="M100 86 C 130 86, 142 77, 172 77"/>
+      <circle class="pa-pulse" r="4"><animateMotion dur="1.6s" repeatCount="indefinite" path="M100 86 C 130 86, 142 77, 172 77"/></circle>
+      <circle class="pa-pulse b" r="4"><animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" path="M100 86 C 130 86, 142 77, 172 77"/></circle>
+    </svg>
+  </div>
+  <div id="pairJoin" hidden>
+    <h1 data-t="pair_title">Bu telefonu bağla</h1>
+    <p class="pair-sub" data-t="pair_sub"></p>
+    <label class="field"><span data-t="device_name">Telefonun adı</span><input id="pairName" maxlength="40" autocomplete="off"></label>
+    <button class="btn primary big" id="pairBtn"><span data-t="connect">Bağlan</span></button>
+    <p class="pair-err" id="pairErr"></p>
+  </div>
+  <div id="pairScan" hidden>
+    <h1 data-t="scan_title">QR kodunu okut</h1>
+    <p class="pair-sub" data-t="scan_sub"></p>
+    <ol class="pair-steps"><li data-t="scan_1"></li><li data-t="scan_2"></li><li data-t="scan_3"></li></ol>
+  </div>
+</section>
+
+<div id="app" class="app" hidden>
+  <header class="topbar">
+    <button class="round-btn" id="bellBtn" aria-label="Bildirimler"><svg><use href="#i-bell"/></svg><i class="dot-badge" id="bellBadge" hidden></i></button>
+    <button class="round-btn" id="cmdBtn" aria-label="Komut"><svg><use href="#i-mic"/></svg></button>
+    <span class="topbar-gap"></span>
+    <button class="round-btn" id="settingsBtn" aria-label="Ayarlar"><svg><use href="#i-sliders"/></svg></button>
+  </header>
+
+  <main id="views">
+    <!-- FILES -->
+    <section class="view" data-view="files">
+      <h1 class="large-title" data-t="tab_files">Dosyalar</h1>
+      <div class="send-grid">
+        <label class="send-tile accent">
+          <input type="file" id="pickMedia" accept="image/*,video/*" multiple hidden>
+          <span class="tile-icon"><svg><use href="#i-photo"/></svg></span>
+          <span class="tile-title" data-t="send_media">Fotoğraf ve video</span>
+          <span class="tile-sub" data-t="to_pc">Bilgisayara gönder</span>
+        </label>
+        <label class="send-tile">
+          <input type="file" id="pickFile" multiple hidden>
+          <span class="tile-icon"><svg><use href="#i-file"/></svg></span>
+          <span class="tile-title" data-t="send_file">Dosya</span>
+          <span class="tile-sub" data-t="any_type">Her türlü dosya</span>
+        </label>
+      </div>
+      <div class="quick-grid">
+        <label class="quick"><input type="file" id="pickCamera" accept="image/*" capture="environment" hidden>
+          <span class="q-icon teal"><svg><use href="#i-camera"/></svg></span><span data-t="snap">Çek ve gönder</span></label>
+        <button class="quick" id="scanBtn"><span class="q-icon orange"><svg><use href="#i-scan"/></svg></span><span data-t="scan_doc">Belge tara</span></button>
+        <label class="quick"><input type="file" id="pickBackup" accept="image/*,video/*" multiple hidden>
+          <span class="q-icon green"><svg><use href="#i-backup"/></svg></span><span data-t="backup">Yedekle</span></label>
+        <button class="quick" id="browseBtn"><span class="q-icon blue"><svg><use href="#i-folder"/></svg></span><span data-t="browse_pc">Bilgisayarda gez</span></button>
+      </div>
+      <div id="uploads" class="group" hidden></div>
+      <h2 class="section-title"><span data-t="from_pc">Bilgisayardan gelenler</span><span class="count" id="outboxCount"></span></h2>
+      <div id="outbox" class="group"></div>
+      <p class="empty" id="outboxEmpty" data-t="outbox_empty"></p>
+    </section>
+
+    <!-- CLIPBOARD -->
+    <section class="view" data-view="clip">
+      <h1 class="large-title" data-t="tab_clip">Pano</h1>
+      <div class="link-banner" id="linkBanner" hidden>
+        <span class="cell-icon blue"><svg><use href="#i-link"/></svg></span>
+        <span class="lb-text"><b data-t="link_from_pc">Bilgisayardan link</b><span id="linkText"></span></span>
+        <button class="btn primary" id="linkOpen" data-t="open">Aç</button>
+        <button class="lb-x" id="linkClose" aria-label="Kapat"><svg><use href="#i-x"/></svg></button>
+      </div>
+      <div class="card pc-clip" id="pcClipCard">
+        <div class="card-head"><span class="card-kicker" data-t="pc_clipboard">Bilgisayarın panosu</span><span class="time" id="pcClipTime"></span></div>
+        <div class="pc-clip-text" id="pcClipText"></div>
+        <div class="row-actions">
+          <button class="btn tonal" id="copyPcClip"><svg><use href="#i-copy"/></svg><span data-t="copy">Kopyala</span></button>
+          <button class="btn tonal" id="openPcClip" hidden><svg><use href="#i-link"/></svg><span data-t="open">Aç</span></button>
+        </div>
+      </div>
+      <div class="card compose">
+        <div class="card-head"><span class="card-kicker" data-t="send_to_pc">Bilgisayara gönder</span>
+          <button class="chip" id="pasteBtn" hidden><svg><use href="#i-paste"/></svg><span data-t="paste">Yapıştır</span></button></div>
+        <textarea id="composeText" rows="3" data-tp="compose_ph"></textarea>
+        <div class="row-actions">
+          <button class="btn primary" id="toClipboard"><svg><use href="#i-clip"/></svg><span data-t="to_clipboard">Panoya koy</span></button>
+          <button class="btn tonal" id="typeAtCursor"><svg><use href="#i-type"/></svg><span data-t="type_it">İmlece yaz</span></button>
+          <button class="btn tonal" id="noteBtn"><svg><use href="#i-note"/></svg><span data-t="as_note">Masaüstüne not</span></button>
+          <button class="btn tonal" id="openOnPc" hidden><svg><use href="#i-link"/></svg><span data-t="open_on_pc">PC'de aç</span></button>
+        </div>
+      </div>
+      <h2 class="section-title"><span data-t="history">Geçmiş</span></h2>
+      <div id="clipHistory" class="group"></div>
+      <p class="empty" id="clipEmpty" data-t="clip_empty"></p>
+    </section>
+
+    <!-- REMOTE -->
+    <section class="view" data-view="remote">
+      <h1 class="large-title" data-t="tab_remote">Kumanda</h1>
+      <div class="segmented" data-seg="remote">
+        <button data-k="pad" class="on" data-t="touchpad">Touchpad</button>
+        <button data-k="kbd" data-t="keyboard">Klavye</button>
+        <button data-k="tablet" data-t="tablet">Tablet</button>
+        <i class="seg-thumb"></i>
+      </div>
+      <div class="pane" data-pane="pad">
+        <div class="pad" id="pad">
+          <canvas id="padCanvas"></canvas>
+          <div class="pad-hint"><span data-t="hint_move"></span><span data-t="hint_tap"></span><span data-t="hint_drag"></span></div>
+        </div>
+        <div class="mouse-btns">
+          <button class="mbtn" data-mb="left" data-t="left">Sol</button>
+          <button class="mbtn mid" data-mb="middle" aria-label="Orta"><i></i></button>
+          <button class="mbtn" data-mb="right" data-t="right">Sağ</button>
+        </div>
+      </div>
+      <div class="pane" data-pane="kbd" hidden>
+        <div class="kbd-card">
+          <div class="kbd-mode"><span class="live-dot"></span><span data-t="live_typing"></span></div>
+          <textarea id="liveKbd" class="live-kbd" rows="4" autocapitalize="off" autocomplete="off" spellcheck="false" data-tp="live_ph"></textarea>
+        </div>
+        <div class="mods">
+          <button class="mod" data-mod="ctrl">Ctrl</button><button class="mod" data-mod="alt">Alt</button>
+          <button class="mod" data-mod="shift">Shift</button><button class="mod" data-mod="win">Win</button>
+        </div>
+        <div class="keyrow">
+          <button class="kk" data-key="esc">Esc</button><button class="kk" data-key="tab">Tab</button>
+          <button class="kk" data-key="backspace">⌫</button><button class="kk" data-key="delete">Del</button>
+          <button class="kk wide" data-key="enter">Enter</button>
+        </div>
+        <div class="arrows">
+          <button class="kk" data-key="home">Home</button>
+          <button class="kk arrow" data-key="up"><svg><use href="#i-left"/></svg></button>
+          <button class="kk" data-key="end">End</button>
+          <button class="kk arrow" data-key="left"><svg><use href="#i-left"/></svg></button>
+          <button class="kk arrow" data-key="down"><svg><use href="#i-left"/></svg></button>
+          <button class="kk arrow" data-key="right"><svg><use href="#i-left"/></svg></button>
+        </div>
+      </div>
+      <div class="pane" data-pane="tablet" hidden>
+        <div class="mon-chips" id="tabletMons"></div>
+        <div class="tablet-wrap"><div class="tablet" id="tablet"><canvas id="tabletCanvas"></canvas>
+          <span class="tablet-hint" data-t="tablet_hint">Bu alan bilgisayar ekranının birebir küçüğü. Parmağın ya da kalemin neredeyse imleç oraya gider; dokunup sürükleyince çizer.</span></div></div>
+        <div class="row-actions center">
+          <button class="chip" id="tabletClear" data-t="clear_ink">Mürekkebi sil</button>
+          <label class="chip"><input type="checkbox" id="tabletHover" hidden><span data-t="hover_mode">Sadece imleç</span></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECK -->
+    <section class="view" data-view="deck">
+      <div class="title-row"><h1 class="large-title" data-t="tab_deck">Tuşlar</h1>
+        <button class="chip" id="deckEdit"><svg><use href="#i-edit"/></svg><span data-t="edit">Düzenle</span></button></div>
+      <div class="segmented" data-seg="deck">
+        <button data-k="keys" class="on" data-t="keys_tab">Tuşlarım</button>
+        <button data-k="apps" data-t="apps_tab">Uygulamalar</button>
+        <i class="seg-thumb"></i>
+      </div>
+      <div class="pane" data-pane="keys">
+        <div class="page-chips" id="deckPages"></div>
+        <div class="deck-grid" id="deckGrid"></div>
+      </div>
+      <div class="pane" data-pane="apps" hidden>
+        <label class="search"><svg><use href="#i-search"/></svg><input id="appSearch" data-tp="search_apps" autocomplete="off"></label>
+        <div class="app-grid" id="appGrid"></div>
+      </div>
+    </section>
+
+    <!-- MEDIA -->
+    <section class="view" data-view="media">
+      <h1 class="large-title" data-t="tab_media">Medya</h1>
+      <div class="segmented" data-seg="media">
+        <button data-k="player" class="on" data-t="player">Oynatıcı</button>
+        <button data-k="slides" data-t="presentation">Sunum</button>
+        <i class="seg-thumb"></i>
+      </div>
+      <div class="pane" data-pane="player">
+        <div class="np" id="np" hidden>
+          <div class="np-bg" id="npBg"></div>
+          <div class="np-art" id="npArt"><svg><use href="#i-play"/></svg></div>
+          <div class="np-meta"><span class="np-app" id="npApp"></span><b id="npTitle"></b><span id="npArtist"></span></div>
+          <div class="np-progress" id="npProgress"><i id="npBar"></i></div>
+          <div class="np-times"><span id="npPos">0:00</span><span id="npDur">0:00</span></div>
+        </div>
+        <div class="player" id="playerFallback">
+          <div class="eq" id="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <p class="player-sub" data-t="player_sub"></p>
+        </div>
+        <div class="transport">
+          <button class="tbtn" data-media="prev" aria-label="Önceki"><svg><use href="#i-prev"/></svg></button>
+          <button class="tbtn main" data-media="play" id="playBtn" aria-label="Oynat/Duraklat">
+            <svg class="ic-play"><use href="#i-play"/></svg><svg class="ic-pause"><use href="#i-pause"/></svg>
+          </button>
+          <button class="tbtn" data-media="next" aria-label="Sonraki"><svg><use href="#i-next"/></svg></button>
+        </div>
+        <div class="vol-card" id="volCard">
+          <div class="vol-row">
+            <button class="vol-mute" id="masterMute"><svg><use href="#i-volup"/></svg></button>
+            <div class="slider" id="masterSlider"><i></i><b></b></div>
+            <span class="vol-val" id="masterVal"></span>
+          </div>
+          <div class="volume" id="volKeys">
+            <button class="vbtn" data-media="voldown" data-repeat aria-label="Sesi kıs"><svg><use href="#i-voldown"/></svg></button>
+            <button class="vbtn" data-media="mute" aria-label="Sessiz"><svg><use href="#i-mute"/></svg></button>
+            <button class="vbtn" data-media="volup" data-repeat aria-label="Sesi aç"><svg><use href="#i-volup"/></svg></button>
+          </div>
+          <div id="mixer" class="mixer"></div>
+        </div>
+      </div>
+      <div class="pane" data-pane="slides" hidden>
+        <div class="slides">
+          <div class="slide-timer"><svg><use href="#i-clock"/></svg><span id="slideTime">00:00</span>
+            <button class="chip" id="slideReset" data-t="reset">Sıfırla</button></div>
+          <div class="slide-nav">
+            <button class="slide-btn" data-key="left"><svg><use href="#i-left"/></svg><span data-t="back">Geri</span></button>
+            <button class="slide-btn fwd" data-key="right"><span data-t="forward">İleri</span><svg><use href="#i-right"/></svg></button>
+          </div>
+          <div class="slide-tools">
+            <button class="btn tonal" data-key="f5"><svg><use href="#i-play"/></svg><span data-t="start">Başlat</span></button>
+            <button class="btn tonal" data-key="b"><svg><use href="#i-screenoff"/></svg><span data-t="black">Siyah ekran</span></button>
+            <button class="btn tonal" data-key="esc"><svg><use href="#i-x"/></svg><span data-t="end">Bitir</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PC -->
+    <section class="view" data-view="pc">
+      <h1 class="large-title" id="pcTitle">PC</h1>
+      <p class="pc-meta" id="pcMeta"></p>
+      <div class="gauges" id="gauges">
+        <div class="gauge" data-g="cpu"><svg viewBox="0 0 44 44"><circle class="g-track" cx="22" cy="22" r="18"/><circle class="g-val" cx="22" cy="22" r="18"/></svg><b>–</b><span>CPU</span></div>
+        <div class="gauge" data-g="ram"><svg viewBox="0 0 44 44"><circle class="g-track" cx="22" cy="22" r="18"/><circle class="g-val" cx="22" cy="22" r="18"/></svg><b>–</b><span data-t="memory">Bellek</span></div>
+        <div class="gauge" data-g="disk"><svg viewBox="0 0 44 44"><circle class="g-track" cx="22" cy="22" r="18"/><circle class="g-val" cx="22" cy="22" r="18"/></svg><b>–</b><span>Disk</span></div>
+        <div class="gauge" data-g="battery"><svg viewBox="0 0 44 44"><circle class="g-track" cx="22" cy="22" r="18"/><circle class="g-val" cx="22" cy="22" r="18"/></svg><b>–</b><span data-t="battery">Pil</span></div>
+      </div>
+      <div class="card net">
+        <div class="net-head">
+          <div><span class="net-label" data-t="download">İndirme</span><b id="netDown">–</b></div>
+          <div><span class="net-label" data-t="upload">Yükleme</span><b id="netUp">–</b></div>
+        </div>
+        <canvas id="netChart" height="70"></canvas>
+      </div>
+      <div class="card bright" id="brightCard" hidden>
+        <div class="vol-row">
+          <span class="vol-mute"><svg><use href="#i-sun"/></svg></span>
+          <div class="slider" id="brightSlider"><i></i><b></b></div>
+          <span class="vol-val" id="brightVal"></span>
+        </div>
+      </div>
+      <h2 class="section-title"><span data-t="screen">Ekran</span></h2>
+      <div class="mon-chips" id="pcMons"></div>
+      <div class="group">
+        <button class="cell" id="watchScreen"><span class="cell-icon blue"><svg><use href="#i-eye"/></svg></span><span class="cell-text" data-t="watch_screen">Ekranı izle ve yönet</span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="cell" id="saveShot"><span class="cell-icon teal"><svg><use href="#i-camera"/></svg></span><span class="cell-text" data-t="screenshot">Ekran görüntüsü al</span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="cell" id="procsBtn"><span class="cell-icon indigo"><svg><use href="#i-list"/></svg></span><span class="cell-text" data-t="programs">Programlar</span><svg class="chev"><use href="#i-chev"/></svg></button>
+      </div>
+      <h2 class="section-title"><span data-t="power">Güç</span></h2>
+      <div class="group">
+        <button class="cell" data-power="lock"><span class="cell-icon gray"><svg><use href="#i-lock"/></svg></span><span class="cell-text" data-t="p_lock">Kilitle</span></button>
+        <button class="cell" data-power="monitor"><span class="cell-icon gray"><svg><use href="#i-screenoff"/></svg></span><span class="cell-text" data-t="p_monitor">Ekranı kapat</span></button>
+        <button class="cell" data-power="sleep"><span class="cell-icon indigo"><svg><use href="#i-moon"/></svg></span><span class="cell-text" data-t="p_sleep">Uyku</span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="cell" data-power="restart"><span class="cell-icon orange"><svg><use href="#i-restart"/></svg></span><span class="cell-text" data-t="p_restart">Yeniden başlat</span><svg class="chev"><use href="#i-chev"/></svg></button>
+        <button class="cell" data-power="shutdown"><span class="cell-icon red"><svg><use href="#i-power"/></svg></span><span class="cell-text" data-t="p_shutdown">Kapat</span><svg class="chev"><use href="#i-chev"/></svg></button>
+      </div>
+      <div class="scheduled" id="scheduled" hidden>
+        <svg><use href="#i-clock"/></svg><span id="scheduledText"></span>
+        <button class="chip danger" id="cancelSchedule" data-t="cancel">İptal</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="tabbar" id="tabbar">
+    <button data-tab="files" class="on"><svg><use href="#i-files"/></svg><span data-t="tab_files">Dosyalar</span><i class="badge" id="filesBadge" hidden></i></button>
+    <button data-tab="clip"><svg><use href="#i-clip"/></svg><span data-t="tab_clip">Pano</span><i class="badge" id="clipBadge" hidden></i></button>
+    <button data-tab="remote"><svg><use href="#i-pointer"/></svg><span data-t="tab_remote">Kumanda</span></button>
+    <button data-tab="deck"><svg><use href="#i-grid"/></svg><span data-t="tab_deck">Tuşlar</span></button>
+    <button data-tab="media"><svg><use href="#i-play"/></svg><span data-t="tab_media">Medya</span></button>
+    <button data-tab="pc"><svg><use href="#i-pc"/></svg><span>PC</span></button>
+  </nav>
+</div>
+
+<!-- Sheets -->
+<div class="scrim" id="scrim"></div>
+<section class="sheet" id="powerSheet">
+  <div class="grabber"></div>
+  <div class="sheet-icon" id="psIcon"><svg><use href="#i-power"/></svg></div>
+  <h3 id="psTitle"></h3>
+  <p class="sheet-sub" id="psSub"></p>
+  <div class="timer-chips" id="psChips">
+    <button class="chip on" data-delay="0" data-t="now">Şimdi</button>
+    <button class="chip" data-delay="900">15 dk</button><button class="chip" data-delay="1800">30 dk</button>
+    <button class="chip" data-delay="3600">1 sa</button><button class="chip" data-delay="7200">2 sa</button>
+  </div>
+  <button class="hold" id="holdBtn">
+    <svg viewBox="0 0 120 120"><circle class="hold-track" cx="60" cy="60" r="54"/><circle class="hold-ring" cx="60" cy="60" r="54"/></svg>
+    <span class="hold-label" data-t="hold">Basılı tut</span>
+  </button>
+  <button class="btn plain" data-close data-t="cancel">İptal</button>
+</section>
+
+<section class="sheet" id="settingsSheet">
+  <div class="grabber"></div>
+  <h3 data-t="settings">Ayarlar</h3>
+  <div class="group">
+    <div class="cell static"><span class="cell-text" data-t="connected_to">Bağlı bilgisayar</span><span class="cell-value" id="setPc"></span></div>
+    <div class="cell static"><span class="cell-text" data-t="this_device">Bu telefon</span><span class="cell-value" id="setDev"></span></div>
+  </div>
+  <div class="group">
+    <div class="cell static"><span class="cell-text" data-t="language">Dil</span>
+      <div class="segmented mini" data-seg="lang"><button data-k="tr">TR</button><button data-k="en">EN</button><i class="seg-thumb"></i></div></div>
+    <div class="cell static"><span class="cell-text" data-t="appearance">Görünüm</span>
+      <div class="segmented mini wide" data-seg="theme"><button data-k="system" data-t="th_system">Sistem</button><button data-k="dark" data-t="th_dark">Koyu</button><button data-k="light" data-t="th_light">Açık</button><i class="seg-thumb"></i></div></div>
+    <div class="cell static col"><span class="cell-text" data-t="accent">Vurgu rengi</span><div class="swatches" id="swatches"></div></div>
+  </div>
+  <div class="group">
+    <div class="cell static col"><div class="cell-line"><span class="cell-text" data-t="pad_speed">Touchpad hızı</span><span class="cell-value" id="speedVal"></span></div>
+      <input type="range" id="speed" min="0.5" max="3" step="0.1"></div>
+    <label class="cell static"><span class="cell-text" data-t="natural_scroll">Doğal kaydırma</span><input type="checkbox" class="switch" id="natural"></label>
+    <label class="cell static"><span class="cell-text" data-t="haptics">Titreşim</span><input type="checkbox" class="switch" id="haptics"></label>
+  </div>
+  <div class="group">
+    <button class="cell danger-cell" id="unpairBtn"><span class="cell-icon red"><svg><use href="#i-unlink"/></svg></span><span class="cell-text" data-t="unpair">Bu telefonun bağlantısını kaldır</span></button>
+  </div>
+  <p class="about" id="about"></p>
+</section>
+
+<section class="sheet tall" id="deckSheet">
+  <div class="grabber"></div>
+  <div class="sheet-bar"><button class="btn plain" data-close data-t="cancel">İptal</button><h3 data-t="edit_key">Tuşu düzenle</h3><button class="btn plain strong" id="deckSave" data-t="done">Bitti</button></div>
+  <div class="key-preview" id="keyPreview"></div>
+  <div class="group">
+    <label class="cell static"><span class="cell-text" data-t="name">Ad</span><input class="cell-input" id="keyName" maxlength="40"></label>
+  </div>
+  <h2 class="section-title"><span data-t="color">Renk</span></h2>
+  <div class="swatches pad16" id="keyColors"></div>
+  <h2 class="section-title"><span data-t="icon">Simge</span></h2>
+  <div class="icon-grid" id="keyIcons"></div>
+  <h2 class="section-title"><span data-t="steps">Adımlar</span></h2>
+  <div id="keySteps" class="steps"></div>
+  <div class="add-step" id="addStep"></div>
+  <div class="group danger-group">
+    <button class="cell" id="keyLeft"><span class="cell-text" data-t="move_left">Sola taşı</span></button>
+    <button class="cell" id="keyRight"><span class="cell-text" data-t="move_right">Sağa taşı</span></button>
+    <button class="cell danger-cell" id="keyDelete"><span class="cell-text" data-t="delete_key">Tuşu sil</span></button>
+  </div>
+</section>
+
+<section class="sheet tall" id="browserSheet">
+  <div class="grabber"></div>
+  <div class="sheet-bar"><button class="btn plain" id="fsBack"><svg><use href="#i-left"/></svg></button><h3 id="fsTitle" data-t="browse_pc">Bilgisayarda gez</h3><button class="btn plain" data-close data-t="done">Bitti</button></div>
+  <div class="crumbs" id="fsCrumbs"></div>
+  <div class="group" id="fsList"></div>
+  <p class="empty" id="fsEmpty" hidden></p>
+</section>
+
+<section class="sheet tall" id="scanSheet">
+  <div class="grabber"></div>
+  <div class="sheet-bar"><button class="btn plain" data-close data-t="cancel">İptal</button><h3 data-t="scan_doc">Belge tara</h3><button class="btn plain strong" id="scanSend" data-t="send">Gönder</button></div>
+  <p class="sheet-sub" data-t="scan_sub2">Her sayfanın fotoğrafını çek. Bridgely sayfaları netleştirir ve tek bir PDF olarak bilgisayara yollar.</p>
+  <div class="scan-pages" id="scanPages"></div>
+  <label class="btn tonal big"><input type="file" id="scanAdd" accept="image/*" capture="environment" hidden><svg><use href="#i-camera"/></svg><span data-t="add_page">Sayfa ekle</span></label>
+  <label class="cell static plain-cell"><span class="cell-text" data-t="doc_mode">Belge modu (siyah-beyaz, keskin)</span><input type="checkbox" class="switch" id="scanBw" checked></label>
+</section>
+
+<section class="sheet tall" id="procSheet">
+  <div class="grabber"></div>
+  <div class="sheet-bar"><span></span><h3 data-t="programs">Programlar</h3><button class="btn plain" data-close data-t="done">Bitti</button></div>
+  <p class="sheet-sub" data-t="procs_sub">Zil simgesine dokun: program kapanınca haber vereyim. Kapatmak için sola kaydırmadan basılı tut.</p>
+  <div class="group" id="procList"></div>
+</section>
+
+<section class="sheet tall" id="bellSheet">
+  <div class="grabber"></div>
+  <div class="sheet-bar"><button class="btn plain" id="bellClear" data-t="clear">Temizle</button><h3 data-t="notifications">Bildirimler</h3><button class="btn plain" data-close data-t="done">Bitti</button></div>
+  <div class="group" id="bellList"></div>
+  <p class="empty" id="bellEmpty" data-t="no_notifications">Bilgisayardan gelen bildirimler burada görünür: indirme bitti, pil azaldı, izlediğin program kapandı.</p>
+</section>
+
+<section class="sheet" id="cmdSheet">
+  <div class="grabber"></div>
+  <h3 data-t="command">Komut</h3>
+  <p class="sheet-sub" data-t="cmd_sub">Yaz ya da klavyedeki mikrofonla söyle.</p>
+  <label class="search big"><svg><use href="#i-mic"/></svg><input id="cmdInput" data-tp="cmd_ph" autocomplete="off" enterkeyhint="go"></label>
+  <div class="cmd-examples" id="cmdExamples"></div>
+</section>
+
+<section class="sheet" id="noteSheet">
+  <div class="grabber"></div>
+  <h3 data-t="as_note">Masaüstüne not</h3>
+  <p class="sheet-sub" data-t="note_sub">Yazdığın, bilgisayarın masaüstünde yapışkan not olarak belirir.</p>
+  <textarea id="noteText" class="note-input" rows="4" data-tp="note_ph"></textarea>
+  <div class="note-colors" id="noteColors"></div>
+  <button class="btn primary big" id="noteSend" data-t="put_on_desktop">Masaüstüne koy</button>
+</section>
+
+<!-- Live screen -->
+<section class="screen-view" id="screenView" hidden>
+  <div class="screen-bar">
+    <button class="round-btn" id="screenClose" aria-label="Kapat"><svg><use href="#i-x"/></svg></button>
+    <div class="segmented dark-seg" data-seg="screen"><button data-k="watch" class="on" data-t="watch">İzle</button><button data-k="control" data-t="control">Yönet</button><i class="seg-thumb"></i></div>
+    <span class="screen-live"><i></i>CANLI</span>
+  </div>
+  <div class="screen-scroll" id="screenScroll"><img id="screenImg" alt=""><canvas id="screenFx"></canvas></div>
+  <p class="screen-hint" id="screenHint"></p>
+  <div class="screen-tools" id="screenTools" hidden>
+    <button class="chip dark" id="scrKbd"><svg><use href="#i-kbd"/></svg><span data-t="keyboard">Klavye</span></button>
+    <button class="chip dark" data-sk="esc">Esc</button><button class="chip dark" data-sk="enter">Enter</button>
+    <button class="chip dark" data-sk="backspace">⌫</button><button class="chip dark" id="scrRight" data-t="right_click">Sağ tık</button>
+  </div>
+  <input id="scrInput" class="offscreen" autocapitalize="off" autocomplete="off">
+</section>
+
+<section class="ring" id="ring" hidden>
+  <div class="ring-stage"><div class="ring-waves"><i></i><i></i><i></i></div>
+    <div class="ring-icon"><svg><use href="#i-bell"/></svg></div></div>
+  <h2 data-t="ring_title">Buradayım!</h2>
+  <p data-t="ring_sub"></p>
+  <button class="btn primary big" id="ringStop" data-t="found_it">Buldum</button>
+</section>
+
+<script src="/app.js"></script>
+</body>
+</html>

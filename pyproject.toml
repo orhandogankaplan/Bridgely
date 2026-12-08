@@ -1,0 +1,10 @@
+[project]
+name = "bridgely"
+version = "1.1.0"
+description = "A bridge between your phone and your Windows PC: files, clipboard, touchpad, media, power."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["PySide6>=6.6", "segno>=1.6", "psutil>=5.9", "pycaw; sys_platform == 'win32'", "winrt-Windows.Media.Control; sys_platform == 'win32'", "winrt-Windows.Storage.Streams; sys_platform == 'win32'"]
+
+[project.gui-scripts]
+bridgely = "bridgely.app:main"

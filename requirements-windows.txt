@@ -1,0 +1,7 @@
+# Optional: volume mixer and "now playing". Bridgely runs without them.
+pycaw>=20230407
+comtypes>=1.2
+winrt-runtime>=2.0
+winrt-Windows.Foundation>=2.0
+winrt-Windows.Media.Control>=2.0
+winrt-Windows.Storage.Streams>=2.0
