@@ -1,0 +1,57 @@
+name: Build Windows release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pyinstaller
+          pip install -r requirements-windows.txt
+        shell: pwsh
+
+      - name: Make the icon
+        run: python -c "import sys; sys.argv=['x','--write-icon','build/Bridgely.ico']; from bridgely.app import main; main()"
+        shell: pwsh
+        env:
+          QT_QPA_PLATFORM: offscreen
+
+      - name: Build the exe
+        run: >
+          pyinstaller --noconfirm --clean --windowed --onedir --name Bridgely
+          --icon build/Bridgely.ico --add-data "bridgely/web;bridgely/web"
+          --collect-submodules winrt --hidden-import pycaw.pycaw Bridgely.pyw
+        shell: pwsh
+
+      - name: Zip it
+        run: Compress-Archive -Path dist/Bridgely/* -DestinationPath "Bridgely-${{ github.event.release.tag_name || 'dev' }}-windows.zip"
+        shell: pwsh
+
+      - name: Attach to the release
+        if: github.event_name == 'release'
+        run: gh release upload "${{ github.event.release.tag_name }}" "Bridgely-${{ github.event.release.tag_name }}-windows.zip" --clobber
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Keep the build (manual runs)
+        if: github.event_name != 'release'
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bridgely-windows
+          path: Bridgely-*-windows.zip
